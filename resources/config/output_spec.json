@@ -1,0 +1,9 @@
+{
+  "main": {"count": 1, "ratio": "1:1", "note": "主图；范本 1254x1254"},
+  "sub": {"count": 8, "ratio": "3:4", "note": "副图；范本 1086x1448，如需全部 1:1 改此处即可"},
+  "sku": {"ratio": "1:1", "note": "购买选项 SKU 图，数量=SKU 数；范本 1254x1254"},
+  "variant_summary": {"count": 1, "ratio": "1:1", "required_when_sku_gte": 2, "note": "所有型号/尺寸总结图，SKU>=2 必交"},
+  "detail": {"count": 9, "ratio": "3:4", "note": "详情图；范本 1086x1448"},
+  "detail_copy": {"count": 1, "slots": 9, "note": "详情页文案，预留 [[DETAIL_IMG_01]]..[[DETAIL_IMG_09]] 槽位"},
+  "output_dir_pattern": "输出/{product}_{country}_{style}/"
+}

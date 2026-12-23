@@ -1,0 +1,32 @@
+{
+  "code": "TH",
+  "locale": "th-TH",
+  "name": "泰国 / ภาษาไทย",
+  "font_candidates": ["C:/Windows/Fonts/LeelawadeeUI.ttf", "C:/Windows/Fonts/Leelawadee.ttf", "C:/Windows/Fonts/tahoma.ttf", "C:/Windows/Fonts/arial.ttf"],
+  "units": {"keep_source_unit": true, "label": "ซม."},
+  "brand_logo_default": "CASA-logo.png",
+  "copy": {
+    "ready_stock": "พร้อมส่ง",
+    "easy_install": "ติดตั้งง่าย",
+    "large_capacity": "ความจุมาก",
+    "stable": "มีเสถียรภาพ",
+    "quality_material": "วัสดุคุณภาพ",
+    "steel_frame": "โครงเหล็กแข็งแรง",
+    "smooth_casters": "ล้อเลื่อนลื่น",
+    "wood_top": "ท็อปไม้ลายธรรมชาติ",
+    "vintage_industrial": "ออกแบบอุตสาหกรรมวินเทจ",
+    "coffee_corner": "เหมาะกับมุมกาแฟ",
+    "tidy_room": "จัดระเบียบห้องได้ดี",
+    "authentic": "ของแท้ คุณภาพดี",
+    "fast_shipping": "จัดส่งทันที",
+    "warranty": "รับประกันคุณภาพ",
+    "variant_count_tpl": "{n} แบบ ในซีรีส์นี้",
+    "color_size_summary_tpl": "{colors} สี · {sizes} ขนาด",
+    "size_label_tpl": "{w} × {d} × {h} ซม."
+  },
+  "compliance_notes": [
+    "沿用源图尺寸数值与单位，不换算",
+    "禁止拼写/语法错误与乱码",
+    "遵守泰国电商广告合规，避免绝对化夸大用语"
+  ]
+}
